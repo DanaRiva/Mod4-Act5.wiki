@@ -24,5 +24,7 @@ Luego de cambiar esta sección, pasamos a generar el movimiento en dos direccion
             self.movey = -self.movey
             newposy = self.rect.move(0,self.movey)
         self.rect = newposy
-Por medio de esta función indicamos que si la imagen llega al borde de la pantalla 
+Por medio de esta función indicamos que si la imagen llega al borde de la pantalla ya sea en el plano de x o y se va a voltear la imagen y la velocidad va a cambiar de signo haciendo que su movimiento sea en la dirección contraria, creando un movimiento cambiante en la imagen sin necesidad de implementar una función tipo randit.
+
 # Conclusión
+En la actividad pude entender mejor el manejo de imágenes como animaciones usando python, a diferencia del bloque anterior donde lo vimos aplicado usando processing, ver diferentes maneras de realizar tareas similares por medio de diferentes lenguajes de programación es algo interesante de realizar ya que nos permite ver las diferencias entre los métodos utilizados.
